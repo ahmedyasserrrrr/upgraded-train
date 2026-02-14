@@ -1,0 +1,2142 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekaz - Skyline Pearl, Dubai Marina</title>
+    <meta name="description"
+        content="Experience the epitome of luxury living in the heart of Dubai Marina with breathtaking views and world-class amenities.">
+    <link rel="shortcut icon" href="img/Rekaz_Al_Dar-removebg-preview.png" type="image/x-icon">
+    <!-- Open Graph Meta Tags (For Social Media) -->
+    <meta property="og:title" content="Rekaz - Skyline Pearl, Dubai Marina">
+    <meta property="og:description"
+        content="Experience the epitome of luxury living in the heart of Dubai Marina with breathtaking views and world-class amenities.">
+    <meta property="og:image"
+        content="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="#">
+    <meta property="og:type" content="website">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Twitter Card (For Twitter Preview) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rekaz - Skyline Pearl, Dubai Marina">
+    <meta name="twitter:description"
+        content="Experience the epitome of luxury living in the heart of Dubai Marina with breathtaking views and world-class amenities.">
+    <meta name="twitter:image"
+        content="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@17.0.19/build/css/intlTelInput.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@17.0.19/build/js/intlTelInput.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-58W9BGNV');</script>
+    <!-- End Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F93EHWV4XF"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-F93EHWV4XF');
+    </script>
+</head>
+
+<style>
+    :root {
+        --luxury-navy: #0A0B1E;
+        --luxury-gold: #C5A059;
+        --luxury-gold-bright: #E8D2A6;
+        --luxury-white: #E0E0E0;
+        --glass-bg: rgba(255, 255, 255, 0.05);
+        --glass-border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Cairo', sans-serif;
+        background-color: var(--luxury-navy);
+        color: var(--luxury-white);
+        overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: 'Playfair Display', serif !important;
+        letter-spacing: 1px;
+        line-height: 1.2;
+    }
+
+    h1 {
+        font-size: clamp(40px, 8vw, 84px);
+    }
+
+    h2 {
+        font-size: clamp(32px, 5vw, 56px);
+    }
+
+    h3 {
+        font-size: clamp(24px, 3vw, 36px);
+    }
+
+    /* Cinematic Foundation */
+    .noise-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 9999;
+        opacity: 0.04;
+        background: url('https://grainy-gradients.vercel.app/noise.svg');
+    }
+
+    .ambient-glow {
+        position: fixed;
+        width: 80vw;
+        height: 80vw;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(197, 160, 89, 0.08) 0%, transparent 70%);
+        filter: blur(100px);
+        z-index: -1;
+        pointer-events: none;
+        animation: glowFloat 20s infinite alternate;
+    }
+
+    @keyframes glowFloat {
+        0% {
+            transform: translate(-20%, -20%) scale(1);
+        }
+
+        100% {
+            transform: translate(30%, 20%) scale(1.2);
+        }
+    }
+
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 100;
+        background: linear-gradient(to bottom, rgba(10, 11, 30, 0.8), transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--glass-border);
+    }
+
+    .logo img {
+        width: 150px;
+        filter: brightness(0) invert(1);
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 40px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: var(--luxury-white);
+        font-weight: 700;
+        font-size: 15px;
+        transition: color 0.3s;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--luxury-gold);
+    }
+
+    .contact-btn {
+        background: var(--luxury-gold);
+        color: #000;
+        padding: 12px 25px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 800;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        font-size: 14px;
+    }
+
+    .contact-btn:hover {
+        background: var(--luxury-gold-bright);
+        transform: scale(1.05);
+    }
+
+    /* Hero */
+    .hero {
+        position: relative;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 10%;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    .video-container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+    }
+
+    .video-container video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, rgba(10, 11, 30, 0.6), rgba(10, 11, 30, 0.9));
+        z-index: 0;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 900px;
+    }
+
+    .badge-container {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .badge {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 8px 18px;
+        border-radius: 50px;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 500;
+        color: #fff;
+    }
+
+    .gold-gradient-text {
+        background: linear-gradient(to right, var(--luxury-gold), var(--luxury-gold-bright));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .hero-title {
+        font-size: clamp(40px, 8vw, 84px);
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 20px;
+        color: #fff;
+    }
+
+    .hero-desc {
+        font-size: clamp(16px, 2vw, 20px);
+        opacity: 0.9;
+        margin-bottom: 40px;
+        line-height: 1.6;
+        color: #fff;
+    }
+
+    .cta-btn {
+        background: linear-gradient(135deg, var(--luxury-gold), #8A6D3B);
+        color: #000;
+        padding: 20px 45px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 800;
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        transition: all 0.4s ease;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .cta-btn:hover {
+        transform: scale(1.05) translateY(-5px);
+        box-shadow: 0 15px 30px rgba(197, 160, 89, 0.4);
+    }
+
+    /* Mobile Bottom Nav */
+    .mobile-bottom-nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(10, 11, 30, 0.85);
+        backdrop-filter: blur(20px);
+        border-top: 1px solid var(--glass-border);
+        display: none;
+        justify-content: space-around;
+        padding: 12px 0;
+        z-index: 1000;
+        border-radius: 20px 20px 0 0;
+    }
+
+    /* Editorial Layouts */
+    .editorial-layout {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        gap: 60px;
+        margin-bottom: 80px;
+        position: relative;
+    }
+
+    .editorial-layout.reverse {
+        grid-template-columns: 1fr 1.5fr;
+    }
+
+    .editorial-main {
+        position: relative;
+    }
+
+    .editorial-num {
+        font-size: 120px;
+        font-weight: 900;
+        color: rgba(197, 160, 89, 0.05);
+        position: absolute;
+        top: -40px;
+        left: -20px;
+        line-height: 1;
+        z-index: -1;
+        font-family: 'Playfair Display', serif;
+    }
+
+    .editorial-title {
+        margin-bottom: 40px;
+        line-height: 1;
+    }
+
+    .editorial-sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        justify-content: center;
+    }
+
+    @media (max-width: 992px) {
+
+        .editorial-layout,
+        .editorial-layout.reverse {
+            grid-template-columns: 1fr !important;
+            gap: 40px;
+        }
+    }
+
+    .mobile-bottom-nav a {
+        color: var(--luxury-white);
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 10px;
+        opacity: 0.7;
+        transition: all 0.3s ease;
+    }
+
+    .mobile-bottom-nav a i {
+        font-size: 20px;
+        margin-bottom: 4px;
+    }
+
+    .mobile-bottom-nav a.active {
+        color: var(--luxury-gold);
+        opacity: 1;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100%;
+        background: var(--luxury-navy);
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        transition: 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+        z-index: 2000;
+    }
+
+    .sidebar.active {
+        right: 0;
+    }
+
+    .sidebar .close-btn {
+        text-align: right;
+        font-size: 30px;
+        cursor: pointer;
+        color: var(--luxury-gold);
+    }
+
+    .sidebar a {
+        text-decoration: none;
+        font-size: 24px;
+        color: white;
+        font-family: 'Playfair Display', serif;
+        border-bottom: 1px solid var(--glass-border);
+        padding-bottom: 15px;
+    }
+
+    .hamburger {
+        display: none;
+        font-size: 26px;
+        cursor: pointer;
+        color: var(--luxury-gold);
+    }
+
+
+    @media (max-width: 992px) {
+
+        .nav-links,
+        .contact-btn {
+            display: none;
+        }
+
+        .hamburger {
+            display: block;
+        }
+
+        .mobile-bottom-nav {
+            display: flex;
+        }
+
+        .main-footer {
+            padding-bottom: 80px;
+        }
+    }
+
+    /* Overview Section Refinements - Round 2 */
+    .overview-section {
+        position: relative;
+        padding: 120px 0;
+        overflow: hidden;
+    }
+
+    .arch-signature {
+        position: absolute;
+        left: -80px;
+        top: 50%;
+        transform: translateY(-50%) rotate(-90deg);
+        font-size: 11px;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        color: var(--luxury-gold);
+        opacity: 0.2;
+        font-weight: 700;
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 10;
+    }
+
+    .decor-runner {
+        position: absolute;
+        background: var(--luxury-gold);
+        opacity: 0.2;
+        pointer-events: none;
+    }
+
+    .decor-runner.h-line {
+        height: 1px;
+    }
+
+    .decor-runner.v-line {
+        width: 1px;
+    }
+
+    .editorial-layout {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 80px;
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 40px;
+        align-items: center;
+    }
+
+    .editorial-main {
+        position: relative;
+    }
+
+    .editorial-sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .editorial-image-box {
+        grid-column: 1 / -1;
+        margin-top: 100px;
+        position: relative;
+    }
+
+    .serif-ital {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 400;
+    }
+
+    .gold-text {
+        color: var(--luxury-gold);
+    }
+
+    .lead-text {
+        font-size: 24px;
+        line-height: 1.6;
+        color: white;
+        margin-bottom: 30px;
+        font-weight: 500;
+    }
+
+    .editorial-content p {
+        font-size: 17px;
+        line-height: 1.8;
+        opacity: 0.8;
+        margin-bottom: 20px;
+    }
+
+    .editorial-divider {
+        width: 80px;
+        height: 2px;
+        background: var(--luxury-gold);
+        margin: 35px 0;
+    }
+
+    .editorial-num {
+        font-size: 160px;
+        font-weight: 900;
+        color: rgba(197, 160, 89, 0.05);
+        position: absolute;
+        top: -80px;
+        left: -40px;
+        z-index: -1;
+        font-family: 'Playfair Display', serif;
+    }
+
+    .stat-aura {
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        padding: 45px 35px;
+        border-radius: 35px;
+        backdrop-filter: blur(25px);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+
+    .stat-aura:hover {
+        border-color: var(--luxury-gold);
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.08);
+    }
+
+    .card-num {
+        font-size: 48px;
+        margin-bottom: 8px;
+        font-weight: 800;
+    }
+
+    .card-num .unit {
+        font-size: 16px;
+        opacity: 0.5;
+        margin-left: 8px;
+    }
+
+    .frame-in-frame {
+        position: relative;
+        padding: 20px;
+    }
+
+    .outer-frame {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 1px solid var(--glass-border);
+        border-radius: 40px;
+        z-index: 0;
+    }
+
+    .glass-overlay-card {
+        position: absolute;
+        top: -60px;
+        right: 100px;
+        background: rgba(10, 11, 30, 0.85);
+        backdrop-filter: blur(40px);
+        border: 1px solid var(--glass-border);
+        padding: 45px;
+        border-radius: 35px;
+        max-width: 350px;
+        z-index: 20;
+        box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6);
+    }
+
+    @media (max-width: 1200px) {
+        .editorial-layout {
+            gap: 40px;
+        }
+
+        .glass-overlay-card {
+            right: 40px;
+        }
+    }
+
+    @media (max-width: 992px) {
+        .editorial-layout {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+
+        .editorial-sidebar {
+            flex-direction: row;
+            justify-content: center;
+        }
+
+        .editorial-sidebar>div {
+            flex: 1;
+        }
+
+        .editorial-divider {
+            margin: 35px auto;
+        }
+
+        .editorial-num {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .arch-signature {
+            display: none;
+        }
+
+        .glass-overlay-card {
+            position: relative;
+            top: 0;
+            right: 0;
+            margin: 30px 0 0;
+            max-width: none;
+            padding: 30px;
+            text-align: left;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .editorial-sidebar {
+            flex-direction: column;
+        }
+
+        .stat-aura {
+            padding: 35px;
+        }
+
+        .overview-section {
+            padding: 80px 0;
+        }
+
+        .editorial-title {
+            font-size: 42px;
+        }
+
+        .lead-text {
+            font-size: 20px;
+        }
+    }
+
+    .distinction-bar {
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        backdrop-filter: blur(20px);
+        padding: 40px;
+        border-radius: 40px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin-top: 60px;
+    }
+
+    .distinction-bar .item {
+        text-align: center;
+    }
+
+    .distinction-bar .label {
+        display: block;
+        font-size: 12px;
+        text-transform: uppercase;
+        color: var(--luxury-gold);
+        margin-bottom: 5px;
+        letter-spacing: 2px;
+    }
+
+    .distinction-bar .val {
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .distinction-bar .divider {
+        width: 1px;
+        height: 40px;
+        background: var(--glass-border);
+    }
+
+    @media (max-width: 992px) {
+        .editorial-layout {
+            grid-template-columns: 1fr;
+            gap: 40px;
+            padding: 0 20px;
+        }
+
+        .editorial-image-box {
+            height: auto;
+            margin-top: 40px;
+        }
+
+        .editorial-image-box img {
+            border-radius: 25px;
+        }
+
+        .distinction-bar {
+            flex-direction: column;
+            gap: 30px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .distinction-bar .divider {
+            display: none;
+        }
+    }
+
+    /* Amenities Section */
+    .amenities-section {
+        max-width: 1300px;
+        margin: 100px auto;
+        padding: 80px 40px;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        border-radius: 50px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .amenities-title {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .amenity-item {
+        position: relative;
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid var(--glass-border);
+        padding: 40px 20px;
+        border-radius: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+        overflow: hidden;
+    }
+
+    .amenity-glow {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 0;
+        height: 0;
+        background: radial-gradient(circle, rgba(197, 160, 89, 0.2) 0%, transparent 70%);
+        transition: width 0.5s, height 0.5s;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .amenity-item:hover .amenity-glow {
+        width: 250px;
+        height: 250px;
+    }
+
+    .amenity-item:hover {
+        border-color: var(--luxury-gold);
+        transform: scale(1.05);
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .amenity-item i {
+        font-size: 36px;
+        color: var(--luxury-gold);
+        z-index: 1;
+    }
+
+    .amenity-item span {
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        z-index: 1;
+    }
+
+    .amenities-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+        margin-top: 50px;
+    }
+
+    /* Location Section */
+    .neighborhood-section {
+        max-width: 1300px;
+        margin: 120px auto;
+        padding: 0 40px;
+    }
+
+    .location-badge {
+        font-size: 11px;
+        letter-spacing: 3px;
+        color: var(--luxury-gold);
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    .proximity-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin: 40px 0;
+    }
+
+    .proximity-item {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid var(--glass-border);
+    }
+
+    .proximity-item .time {
+        font-weight: 900;
+        color: var(--luxury-gold);
+        font-size: 14px;
+        min-width: 60px;
+    }
+
+    .proximity-item .landmark {
+        font-size: 16px;
+        opacity: 0.8;
+    }
+
+    .mini-payment-card {
+        background: var(--glass-bg);
+        border: 1px solid var(--luxury-gold);
+        padding: 30px;
+        border-radius: 25px;
+        margin-top: 20px;
+    }
+
+    .map-frame {
+        width: 100%;
+        height: 600px;
+        border-radius: 40px;
+        overflow: hidden;
+        border: 1px solid var(--glass-border);
+        position: relative;
+        z-index: 1;
+    }
+
+    .map-frame iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        filter: grayscale(1) invert(0.9) contrast(1.2);
+    }
+
+    .editorial-num.large {
+        font-size: 180px;
+        right: -40px;
+        left: auto;
+        bottom: -60px;
+        top: auto;
+    }
+
+    @media (max-width: 992px) {
+        .map-frame {
+            height: 450px;
+        }
+    }
+
+    /* Gallery Section */
+    .fake-wrap {
+        max-width: 1300px;
+        margin: 80px auto;
+        padding: 0 20px;
+    }
+
+    .fake-title {
+        color: var(--luxury-gold);
+        font-size: 42px;
+        font-weight: 800;
+        margin-bottom: 40px;
+        font-family: 'Playfair Display', serif;
+        text-align: center;
+    }
+
+    .fake-img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+        border: 1px solid var(--glass-border);
+    }
+
+    .fake-img:hover {
+        transform: scale(1.03);
+        border-color: var(--luxury-gold);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .fake-lightbox {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(10, 11, 30, 0.95);
+        backdrop-filter: blur(10px);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 2000;
+    }
+
+    .fake-lightbox img {
+        max-width: 90%;
+        font-size: 40px;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    .fake-close {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        font-size: 40px;
+        color: white;
+        cursor: pointer;
+    }
+
+    .masonry-grid {
+        columns: 3 300px;
+        column-gap: 30px;
+        max-width: 1400px;
+        margin: auto;
+    }
+
+    .masonry-item {
+        break-inside: avoid;
+        margin-bottom: 30px;
+        position: relative;
+        border-radius: 30px;
+        overflow: hidden;
+        border: 1px solid var(--glass-border);
+        transition: border-color 0.3s;
+    }
+
+    .masonry-item:hover {
+        border-color: var(--luxury-gold);
+    }
+
+    .masonry-item .fake-img {
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+        border: none;
+        display: block;
+    }
+
+    @media (max-width: 992px) {
+        .masonry-grid {
+            columns: 2 250px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .masonry-grid {
+            columns: 1;
+        }
+    }
+
+    /* Floor Plan Section */
+    .plans-wrapper {
+        max-width: 1400px;
+        margin: 120px auto;
+        padding: 0 40px;
+    }
+
+    .floor-header {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+    .premium-tabs {
+        display: inline-flex;
+        gap: 40px;
+        margin-top: 30px;
+        border-bottom: 1px solid var(--glass-border);
+        padding: 0 20px;
+    }
+
+    .floor-tab {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 16px;
+        font-weight: 700;
+        padding: 15px 0;
+        cursor: pointer;
+        position: relative;
+        opacity: 0.5;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    .floor-tab.active {
+        opacity: 1;
+        color: var(--luxury-gold);
+    }
+
+    .tab-indicator {
+        position: absolute;
+        bottom: -1px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--luxury-gold);
+        transition: width 0.3s ease;
+    }
+
+    .floor-tab.active .tab-indicator {
+        width: 100%;
+    }
+
+    .floor-pane {
+        display: none;
+        animation: paneEntry 0.6s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+    }
+
+    .floor-pane.active {
+        display: block;
+    }
+
+    @keyframes paneEntry {
+        0% {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .pane-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 60px;
+        align-items: center;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        padding: 60px;
+        border-radius: 40px;
+        backdrop-filter: blur(20px);
+    }
+
+    .pane-visual img {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        filter: grayscale(1) brightness(1.2);
+        mix-blend-mode: lighten;
+    }
+
+    .data-header h3 {
+        font-size: 36px;
+        margin-bottom: 10px;
+    }
+
+    .data-header p {
+        opacity: 0.6;
+        margin-bottom: 40px;
+    }
+
+    .data-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+
+    .data-item {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .data-item .label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--luxury-gold);
+    }
+
+    .data-item .val {
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    @media (max-width: 992px) {
+        .pane-grid {
+            grid-template-columns: 1fr;
+            padding: 30px;
+        }
+
+        .premium-tabs {
+            gap: 20px;
+            overflow-x: auto;
+            width: 100%;
+            display: flex;
+        }
+
+        .floor-tab {
+            white-space: nowrap;
+            font-size: 14px;
+        }
+    }
+
+    /* Inquiry Section */
+    .inquiry-section {
+        padding: 120px 20px;
+        background: radial-gradient(circle at center, rgba(197, 160, 89, 0.05) 0%, transparent 70%);
+    }
+
+    .inquiry-container {
+        max-width: 900px;
+        margin: auto;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        backdrop-filter: blur(30px);
+        border-radius: 50px;
+        padding: 80px 60px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .inquiry-title {
+        text-align: center;
+        font-size: 56px;
+        margin-bottom: 15px;
+    }
+
+    .inquiry-subtitle {
+        text-align: center;
+        opacity: 0.7;
+        margin-bottom: 60px;
+        font-size: 18px;
+    }
+
+    .luxury-form {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .form-row {
+        display: flex;
+        gap: 30px;
+    }
+
+    .form-group {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--luxury-gold);
+        font-weight: 700;
+    }
+
+    .form-group input {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--glass-border);
+        padding: 18px 25px;
+        border-radius: 15px;
+        color: white;
+        font-size: 16px;
+        transition: all 0.3s ease;
+    }
+
+    .form-group input:focus {
+        outline: none;
+        border-color: var(--luxury-gold);
+        background: rgba(255, 255, 255, 0.08);
+        box-shadow: 0 0 20px rgba(197, 160, 89, 0.2);
+    }
+
+    .btn-vt {
+        background: linear-gradient(to right, var(--luxury-gold), #8A6D3B);
+        color: #000;
+        padding: 22px;
+        border-radius: 50px;
+        border: none;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        cursor: pointer;
+        transition: all 0.4s ease;
+        margin-top: 20px;
+        font-size: 15px;
+    }
+
+    .btn-vt:hover {
+        transform: scale(1.02);
+        box-shadow: 0 15px 30px rgba(197, 160, 89, 0.4);
+    }
+
+    @media (max-width: 768px) {
+        .form-row {
+            flex-direction: column;
+        }
+
+        .inquiry-container {
+            padding: 50px 30px;
+            border-radius: 30px;
+        }
+
+        .inquiry-title {
+            font-size: 36px;
+        }
+    }
+
+    /* Footer Styles */
+    .main-footer {
+        background: #050614;
+        padding: 100px 0 0;
+        border-top: 1px solid var(--glass-border);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .footer-container {
+        max-width: 1400px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1.2fr 2fr;
+        gap: 100px;
+        padding: 0 40px 80px;
+    }
+
+    .footer-logo {
+        width: 200px;
+        margin-bottom: 30px;
+        filter: brightness(0) invert(1);
+    }
+
+    .footer-tagline {
+        font-size: 16px;
+        line-height: 1.8;
+        opacity: 0.6;
+        margin-bottom: 35px;
+        max-width: 400px;
+    }
+
+    .footer-columns {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    }
+
+    .footer-col h4 {
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        color: var(--luxury-gold);
+        margin-bottom: 35px;
+        font-weight: 800;
+    }
+
+    .footer-col a,
+    .footer-col p {
+        display: block;
+        color: rgba(255, 255, 255, 0.5);
+        text-decoration: none;
+        font-size: 15px;
+        margin-bottom: 18px;
+        transition: all 0.3s ease;
+    }
+
+    .footer-col a:hover {
+        color: var(--luxury-gold);
+        transform: translateX(5px);
+    }
+
+    .footer-col i {
+        margin-right: 15px;
+        color: var(--luxury-gold);
+        width: 20px;
+    }
+
+    .social-icons {
+        display: flex;
+        gap: 20px;
+    }
+
+    .social-link {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.05);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        border: 1px solid var(--glass-border);
+        transition: all 0.4s ease;
+        text-decoration: none;
+    }
+
+    .social-link:hover {
+        background: var(--luxury-gold);
+        color: #000;
+        transform: translateY(-5px);
+        border-color: var(--luxury-gold);
+    }
+
+    .footer-legal {
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        padding: 40px 0;
+        text-align: center;
+    }
+
+    .legal-content p {
+        font-size: 14px;
+        opacity: 0.4;
+        letter-spacing: 1px;
+    }
+
+    @media (max-width: 1100px) {
+        .footer-container {
+            grid-template-columns: 1fr;
+            gap: 60px;
+        }
+
+        .footer-tagline {
+            max-width: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .footer-columns {
+            grid-template-columns: 1fr;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 20px;
+        }
+    }
+
+    /* WhatsApp Button */
+    .whatsapp-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 999;
+        background-color: #25D366;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .whatsapp-btn img {
+        width: 28px;
+        height: 28px;
+        filter: invert(100%) brightness(200%);
+    }
+
+    .whatsapp-btn:hover {
+        transform: scale(1.08);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.35);
+    }
+</style>
+</head>
+
+<body class="bg-50">
+
+    <!-- Mobile Bottom Nav -->
+    <nav class="mobile-bottom-nav">
+        <a href="#Home" class="active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#Overview">
+            <i class="fas fa-info-circle"></i>
+            <span>Overview</span>
+        </a>
+        <a href="#Floor">
+            <i class="fas fa-building"></i>
+            <span>Floor Plans</span>
+        </a>
+        <a href="#Gallery">
+            <i class="fas fa-images"></i>
+            <span>Gallery</span>
+        </a>
+        <a href="#BROCHURE">
+            <i class="fas fa-file-download"></i>
+            <span>Inquire</span>
+        </a>
+        <a href="https://wa.me/+97180030033" target="_blank" class="whatsapp-nav-link">
+            <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+            <span>WhatsApp</span>
+        </a>
+    </nav>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img/Rekaz_Properties_Logo-1-removebg-preview.png" alt="Logo">
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#Overview">Overview</a>
+            <a href="#Amenities">Amenities</a>
+            <a href="#Floor">Floor Plans</a>
+            <a href="#Gallery">Gallery</a>
+            <a href="#Location">Location</a>
+        </div>
+        <a href="contact.html" class="contact-btn">Get In Touch</a>
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <section class="hero" id="Home">
+        <div class="video-container">
+            <video autoplay muted loop playsinline
+                poster="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1920&q=80">
+                <source
+                    src="https://assets.mixkit.co/videos/preview/mixkit-modern-apartment-building-exterior-4416-large.mp4"
+                    type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="badge-container" data-aos="fade-down" data-aos-delay="200">
+                <div class="badge"><i class="fa-solid fa-location-dot"></i> <span class="gold-gradient-text">Dubai
+                        Marina</span></div>
+                <div class="badge"><i class="fa-solid fa-tag"></i> <span class="gold-gradient-text">High Roi</span>
+                </div>
+            </div>
+
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">
+                Skyline <span class="gold-gradient-text">Pearl</span><br />
+                Dubai Waterfront
+            </h1>
+
+            <p class="hero-desc" data-aos="fade-up" data-aos-delay="600">
+                Elevate your lifestyle with our exclusive selection of ultra-luxury residences in the heart of Dubai
+                Marina.
+                Experience the pinnacle of sophisticated living.
+            </p>
+
+            <a href="#BROCHURE" class="cta-btn" data-aos="zoom-in" data-aos-delay="800">
+                Inquire Now <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="close-btn" id="sidebarCloseBtn"><i class="fas fa-times"></i></div>
+        <a href="index.html">Home</a>
+        <a href="#Overview">Overview</a>
+        <a href="#Amenities">Amenities</a>
+        <a href="#Floor">Floor Plans</a>
+        <a href="#Gallery">Gallery</a>
+        <a href="#Location">Location</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+
+    <section class="overview-section" id="Overview">
+        <!-- Vertical Architectural Signature -->
+        <div class="arch-signature">EST. 2026 / MARINA DISTRICT / SIGNATURE RESIDENCE</div>
+
+        <!-- Decorative Runners -->
+        <div class="decor-runner h-line" style="top: 10%; left: -50px; width: 150px;"></div>
+        <div class="decor-runner v-line" style="top: -20px; right: 10%; height: 100px;"></div>
+
+        <div class="editorial-layout">
+            <!-- Asymmetrical Grid -->
+            <div class="editorial-main" data-aos="fade-up">
+                <span class="editorial-num">01</span>
+                <h2 class="editorial-title">
+                    <span class="serif-ital">Sophisticated</span> <br>
+                    <span class="gold-gradient-text">Urban Sanctuary</span>
+                </h2>
+                <div class="editorial-content">
+                    <p class="lead-text">
+                        Skyline Pearl isn't just a residence; it's a <span class="gold-text">curated statement</span> of
+                        architectural elegance in Dubai's most vibrant waterfront district.
+                    </p>
+                    <div class="editorial-divider"></div>
+                    <p>
+                        Meticulously crafted with floor-to-ceiling glass and high-performance engineering, every corner
+                        reflects a dedication to ultra-luxury living. Experience a home where the horizon of the Arabian
+                        Gulf becomes your daily backdrop.
+                    </p>
+                </div>
+            </div>
+
+            <div class="editorial-sidebar">
+                <div class="editorial-card stat-aura" data-aos="fade-left" data-aos-delay="200">
+                    <div class="card-glow"></div>
+                    <h3 class="card-num">850 <span class="unit">FT²</span></h3>
+                    <p class="card-label">Curated Living Space</p>
+                    <div class="card-decor"></div>
+                </div>
+                <div class="editorial-card stat-aura highlight" data-aos="fade-left" data-aos-delay="400">
+                    <div class="card-glow"></div>
+                    <h3 class="card-num">360°</h3>
+                    <p class="card-label">Panoramic Horizon View</p>
+                    <div class="card-decor"></div>
+                </div>
+            </div>
+
+            <div class="editorial-image-box frame-in-frame" data-aos="zoom-out" data-aos-delay="300">
+                <div class="outer-frame"></div>
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+                    alt="Interior View">
+                <div class="glass-overlay-card" data-aos="fade-up" data-aos-delay="600">
+                    <i class="fas fa-quote-left gold-text"></i>
+                    <p>Architectural excellence is not an act, but a habit of perfection.</p>
+                </div>
+                <div class="image-label">Marina Penthouse Narrative Design</div>
+            </div>
+        </div>
+
+        <div class="distinction-bar" data-aos="fade-up">
+            <div class="item">
+                <span class="label">Location</span>
+                <span class="val">Dubai Marina, UAE</span>
+            </div>
+            <div class="divider"></div>
+            <div class="item">
+                <span class="label">Investment</span>
+                <span class="val">High ROI Potential</span>
+            </div>
+            <div class="divider"></div>
+            <div class="item">
+                <span class="label">Pricing</span>
+                <span class="val">From AED 1.5M</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="amenities-section" id="Amenities">
+        <div data-aos="fade-up">
+            <h3 class="amenities-title">World-Class <span class="gold-gradient-text">Amenities</span></h3>
+            <div class="underline"></div>
+
+            <div class="amenities-grid">
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-swimming-pool"></i>
+                    <span>Infinity Pool</span>
+                </div>
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-dumbbell"></i>
+                    <span>Sky Fitness Gym</span>
+                </div>
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-parking"></i>
+                    <span>Private Valet</span>
+                </div>
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-shield-alt"></i>
+                    <span>24/7 Security</span>
+                </div>
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-utensils"></i>
+                    <span>Signature Dining</span>
+                </div>
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-leaf"></i>
+                    <span>Zen Gardens</span>
+                </div>
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-spa"></i>
+                    <span>Luxury Spa</span>
+                </div>
+                <div class="amenity-item" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="amenity-glow"></div>
+                    <i class="fas fa-child"></i>
+                    <span>Kids Sanctuary</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="plans-wrapper" id="Floor">
+        <div class="floor-layout">
+            <div class="floor-header" data-aos="fade-up">
+                <h2 class="editorial-title">Elite <span class="gold-gradient-text">Floor Plans</span></h2>
+                <div class="premium-tabs">
+                    <button class="floor-tab active" onclick="toggleFloorPlan('plan1', this)">1 Bedroom <span
+                            class="tab-indicator"></span></button>
+                    <button class="floor-tab" onclick="toggleFloorPlan('plan2', this)">2 Bedroom <span
+                            class="tab-indicator"></span></button>
+                    <button class="floor-tab" onclick="toggleFloorPlan('plan3', this)">Penthouse <span
+                            class="tab-indicator"></span></button>
+                </div>
+            </div>
+
+            <div class="floor-panes" data-aos="zoom-in">
+                <!-- Plan 1 -->
+                <div id="plan1" class="floor-pane active">
+                    <div class="pane-grid">
+                        <div class="pane-visual">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
+                                alt="1 Bed Plan">
+                        </div>
+                        <div class="pane-data">
+                            <div class="data-header">
+                                <h3>Sky Suite A</h3>
+                                <p>Optimized for elevated single or couple living.</p>
+                            </div>
+                            <div class="data-grid">
+                                <div class="data-item">
+                                    <span class="label">Total Area</span>
+                                    <span class="val">850 Sq. Ft.</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Living Rooms</span>
+                                    <span class="val">01</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Bathrooms</span>
+                                    <span class="val">02</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Terrace</span>
+                                    <span class="val">120 Sq. Ft.</span>
+                                </div>
+                            </div>
+                            <a href="#BROCHURE" class="cta-btn magnetic">Experience This View <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 2 -->
+                <div id="plan2" class="floor-pane">
+                    <div class="pane-grid">
+                        <div class="pane-visual">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
+                                alt="2 Bed Plan">
+                        </div>
+                        <div class="pane-data">
+                            <div class="data-header">
+                                <h3>Executive Suite</h3>
+                                <p>A sophisticated blend of space and cinematic views.</p>
+                            </div>
+                            <div class="data-grid">
+                                <div class="data-item">
+                                    <span class="label">Total Area</span>
+                                    <span class="val">1,250 Sq. Ft.</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Living Rooms</span>
+                                    <span class="val">01</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Bathrooms</span>
+                                    <span class="val">03</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Terrace</span>
+                                    <span class="val">180 Sq. Ft.</span>
+                                </div>
+                            </div>
+                            <a href="#BROCHURE" class="cta-btn magnetic">Experience This View <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 3 (New) -->
+                <div id="plan3" class="floor-pane">
+                    <div class="pane-grid">
+                        <div class="pane-visual">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
+                                alt="Penthouse Plan">
+                        </div>
+                        <div class="pane-data">
+                            <div class="data-header">
+                                <h3>Royal Penthouse</h3>
+                                <p>The ultimate expression of height and status.</p>
+                            </div>
+                            <div class="data-grid">
+                                <div class="data-item">
+                                    <span class="label">Total Area</span>
+                                    <span class="val">2,850 Sq. Ft.</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Living Rooms</span>
+                                    <span class="val">02</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Bathrooms</span>
+                                    <span class="val">05</span>
+                                </div>
+                                <div class="data-item">
+                                    <span class="label">Terrace</span>
+                                    <span class="val">450 Sq. Ft.</span>
+                                </div>
+                            </div>
+                            <a href="#BROCHURE" class="cta-btn magnetic">Experience This View <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="fake-wrap" id="Gallery">
+        <h2 class="fake-title">Cinematic <span class="gold-gradient-text">Gallery</span></h2>
+        <div class="masonry-grid">
+            <div class="masonry-item item-large" data-aos="fade-up">
+                <img class="fake-img"
+                    src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80"
+                    alt="Gallery 1">
+            </div>
+            <div class="masonry-item" data-aos="fade-up" data-aos-delay="100">
+                <img class="fake-img"
+                    src="https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=800&q=80"
+                    alt="Gallery 2">
+            </div>
+            <div class="masonry-item item-tall" data-aos="fade-up" data-aos-delay="200">
+                <img class="fake-img"
+                    src="https://images.unsplash.com/photo-1522050212171-3c9aa1fab8a6?auto=format&fit=crop&w=800&q=1200"
+                    alt="Gallery 3">
+            </div>
+            <div class="masonry-item" data-aos="fade-up" data-aos-delay="300">
+                <img class="fake-img"
+                    src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80"
+                    alt="Gallery 4">
+            </div>
+            <div class="masonry-item item-large" data-aos="fade-up" data-aos-delay="400">
+                <img class="fake-img"
+                    src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80"
+                    alt="Gallery 5">
+            </div>
+            <div class="masonry-item" data-aos="fade-up" data-aos-delay="500">
+                <img class="fake-img"
+                    src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80"
+                    alt="Gallery 6">
+            </div>
+        </div>
+    </section>
+
+    <div class="neighborhood-section" id="Location">
+        <div class="editorial-layout reverse">
+            <!-- Proximity Sidebar -->
+            <div class="editorial-sidebar" data-aos="fade-right">
+                <div class="location-badge"><i class="fas fa-map-marker-alt"></i> THE EPICENTER OF LUXURY</div>
+                <h2 class="editorial-title">Masterfully <span class="gold-gradient-text">Connected</span></h2>
+
+                <div class="proximity-list">
+                    <div class="proximity-item" data-aos="fade-up" data-aos-delay="100">
+                        <span class="time">05 MIN</span>
+                        <span class="landmark">Dubai Marina Mall</span>
+                    </div>
+                    <div class="proximity-item" data-aos="fade-up" data-aos-delay="200">
+                        <span class="time">10 MIN</span>
+                        <span class="landmark">Palm Jumeirah</span>
+                    </div>
+                    <div class="proximity-item" data-aos="fade-up" data-aos-delay="300">
+                        <span class="time">15 MIN</span>
+                        <span class="landmark">Mall of the Emirates</span>
+                    </div>
+                    <div class="proximity-item" data-aos="fade-up" data-aos-delay="400">
+                        <span class="time">20 MIN</span>
+                        <span class="landmark">Downtown Dubai / Burj Khalifa</span>
+                    </div>
+                </div>
+
+                <!-- Payment Plan Integration (Boutique Mode) -->
+                <div class="mini-payment-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="label"><i class="fas fa-calendar-alt"></i> DELIVERY</div>
+                    <div class="val">Q4 2026</div>
+                    <div class="sub">10% Down Payment | 40/60 Structure</div>
+                </div>
+            </div>
+
+            <!-- Map Narrative -->
+            <div class="editorial-main map-editorial" data-aos="fade-left">
+                <div class="map-frame">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.003!2d55.138!3d25.078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f6ca9525c34e7%3A0xe5a9df6732f7b8e!2sDubai%20Marina!5e0!3m2!1sen!2sae!4v1625470000000!5m2!1sen!2sae"
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+                <div class="editorial-num large">DXB</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="fake-lightbox" id="lightbox">
+        <span class="fake-close" id="close">&times;</span>
+        <img id="lightbox-img" src="" alt="">
+        <div class="fake-controls">
+            <span class="fake-btn" id="prev">&#10094;</span>
+            <span class="fake-btn" id="next">&#10095;</span>
+        </div>
+    </div>
+
+    <div class="inquiry-section" id="BROCHURE">
+        <div class="inquiry-container" data-aos="fade-up">
+            <div class="inquiry-content">
+                <h2 class="inquiry-title">Begin Your <span class="gold-gradient-text">Legacy</span></h2>
+                <p class="inquiry-subtitle">Download the exclusive brochure and private pricing details for Skyline
+                    Pearl.</p>
+
+                <form action="#" method="POST" class="luxury-form">
+                    <input type="hidden" name="project_title" value="Skyline Pearl">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input name="name" type="text" placeholder="Your Name" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input id="phone" name="phone" type="tel" required />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input name="email" type="email" placeholder="email@example.com" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Country of Residence</label>
+                        <input id="country" name="country" type="text" required readonly />
+                    </div>
+
+                    <button type="submit" class="btn-vt">Get Choice Units & Brochure</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+
+    <br><br>
+
+
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-branding">
+                <img src="img/Rekaz_Properties_Logo-1-removebg-preview.png" alt="Logo" class="footer-logo">
+                <p class="footer-tagline">Defining the next generation of luxury real estate in Dubai. Architectural
+                    excellence meets world-class living.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/18eEpfGZPK/?mibextid=wwXIfr" class="social-link"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/rekaz.ae?igsh=MWE3OXRvNTUyZmk2bw%3D%3D&utm_source=qr"
+                        class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="#">Our Vision</a>
+                    <a href="#">Portfolio</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Offplan Projects</a>
+                    <a href="#">Investment Guide</a>
+                    <a href="#">Market Trends</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Dubai Marina, UAE</p>
+                    <p><i class="fas fa-phone"></i> 800 300 33</p>
+                    <p><i class="fas fa-envelope"></i> info@rekaz.ae</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-legal">
+            <div class="legal-content">
+                <p>&copy; 2026 Rekaz Properties. All Rights Reserved. <span class="gold-gradient-text">Designed for
+                        Excellence.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <br>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // AOS Init
+            AOS.init({
+                duration: 1000,
+                once: true,
+                offset: 100
+            });
+
+            // Sidebar Logic
+            const hamburger = document.querySelector('.hamburger');
+            const sidebar = document.getElementById('sidebar');
+            const sidebarCloseBtn = document.getElementById('sidebarCloseBtn');
+
+            if (hamburger && sidebar && sidebarCloseBtn) {
+                hamburger.addEventListener('click', () => sidebar.classList.add('active'));
+                sidebarCloseBtn.addEventListener('click', () => sidebar.classList.remove('active'));
+            }
+
+            // Mobile Nav Active State
+            const sections = document.querySelectorAll('section[id], div[id].plans-wrapper, div[id].inquiry-section');
+            const navLinks = document.querySelectorAll('.mobile-bottom-nav a');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (pageYOffset >= sectionTop - 200) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').includes(current)) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // Smooth Scroll
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    if (sidebar) sidebar.classList.remove('active');
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            });
+
+            // Lightbox functionality
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxClose = document.getElementById('close');
+
+            if (lightbox && lightboxImg && lightboxClose) {
+                document.querySelectorAll('.fake-img').forEach(img => {
+                    img.onclick = () => {
+                        lightbox.style.display = 'flex';
+                        lightboxImg.src = img.src;
+                    }
+                });
+
+                lightboxClose.onclick = () => {
+                    lightbox.style.display = 'none';
+                }
+
+                window.onclick = (e) => {
+                    if (e.target == lightbox) lightbox.style.display = 'none';
+                }
+            }
+        });
+
+        function toggleFloorPlan(id, btn) {
+            document.querySelectorAll('.floor-tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.floor-pane').forEach(p => p.classList.remove('active'));
+
+            btn.classList.add('active');
+            const target = document.getElementById(id);
+            if (target) target.classList.add('active');
+        }
+
+        // Brochure Form Logic
+        const form = document.querySelector("form");
+        const countryInput = document.querySelector("#country");
+        const phoneInputField = document.querySelector("#phone");
+
+        if (phoneInputField && countryInput) {
+            const iti = window.intlTelInput(phoneInputField, {
+                initialCountry: "auto",
+                separateDialCode: true,
+                geoIpLookup: function (callback) {
+                    fetch('https://ipapi.co/json')
+                        .then(res => res.json())
+                        .then(data => {
+                            callback(data.country_code);
+                            countryInput.value = data.country_name;
+                        })
+                        .catch(err => {
+                            console.error("Failed to fetch country", err);
+                            countryInput.value = "Unknown";
+                        });
+                },
+                utilsScript: "https://cdn.jsdelivr.net/npm/intl-tel-input@17.0.19/build/js/utils.js",
+            });
+
+            if (form) {
+                form.addEventListener("submit", function (e) {
+                    if (!countryInput.value) {
+                        e.preventDefault();
+                        alert("Please wait for country detection to complete.");
+                    }
+                });
+            }
+        }
+
+        // Magnetic Button Interaction
+        const magneticBtns = document.querySelectorAll('.cta-btn, .contact-btn, .btn-vt, .btn');
+        magneticBtns.forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                btn.style.transform = `translate(${x * 0.3}px, ${y * 0.5}px) scale(1.05)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = `translate(0, 0) scale(1)`;
+            });
+        });
+
+        // Stat Card Aura Interaction
+        const statCards = document.querySelectorAll('.stat-aura');
+        statCards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = ((e.clientX - rect.left) / rect.width) * 100;
+                const y = ((e.clientY - rect.top) / rect.height) * 100;
+                card.style.setProperty('--mouse-x', `${x}%`);
+                card.style.setProperty('--mouse-y', `${y}%`);
+            });
+        });
+
+        // Count Up Animation
+        const countElements = document.querySelectorAll('.card-num');
+        const countObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = entry.target;
+                    const endVal = parseFloat(target.innerText);
+                    if (isNaN(endVal)) return;
+
+                    let startVal = 0;
+                    const duration = 2000;
+                    const startTime = performance.now();
+
+                    function updateCount(currentTime) {
+                        const elapsed = currentTime - startTime;
+                        const progress = Math.min(elapsed / duration, 1);
+                        const easedProgress = 1 - Math.pow(1 - progress, 3); // easeOutCubic
+
+                        const currentVal = (easedProgress * endVal).toFixed(target.innerText.includes('.') ? 1 : 0);
+                        target.innerHTML = `${currentVal}${target.innerText.replace(/[0-9.]/g, '')}`;
+
+                        if (progress < 1) {
+                            requestAnimationFrame(updateCount);
+                        }
+                    }
+                    requestAnimationFrame(updateCount);
+                    countObserver.unobserve(target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        countElements.forEach(el => countObserver.observe(el));
+    </script>
+</body>
+
+</html>
